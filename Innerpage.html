@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Operation Thunder - Dr. Ravinder Singhal</title>
+ <meta name="description" content="Operation Thunder led by Dr. Ravinder Singhal – Anti-drug campaign in Nagpur dismantling narcotics networks.">
+<meta name="keywords" content="Operation Thunder, Dr. Ravinder Singhal, Nagpur Police, anti-drug operation, facial recognition, drug bust">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/custom-style.css">
+  <style>
+    body {
+      background-color: #16181C;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .play-btn {
+      background-color: #F44336;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 2rem;
+    }
+
+    .play-btn:hover {
+      background-color: #e53935;
+    }
+
+ .player-bar {
+    background-color: #1E1F23;
+    position: fixed;
+    bottom: 0;
+    width: 89%;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+}
+
+    .player-bar img {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .progress-bar {
+      height: 4px;
+      background-color: #F44336;
+    }
+
+    .icon-btn {
+      color: #aaa;
+      margin: 0 10px;
+      font-size: 1.25rem;
+    }
+
+    .icon-btn:hover {
+      color: #fff;
+    }
+        header {
+      display: flex;
+      background-color: #1f1f1f;
+      padding: 15px 30px;
+      gap: 30px;
+      font-weight: bold;
+    }
+    header span {
+      color: #fff;
+      cursor: pointer;
+    }
+    header .active {
+      color: #e53935;
+      border-bottom: 2px solid #e53935;
+    }
+    .description {
+      padding: 20px 30px;
+      font-size: 16px;
+      color: #ccc;
+    }
+    .episode {
+      display: flex;
+      padding: 20px 30px;
+      align-items: center;
+      border-bottom: 1px solid #2c2c2c;
+    }
+    .episode img {
+      width: 100px;
+      height: 100px;
+      margin-right: 20px;
+    }
+    .episode .info {
+      flex-grow: 1;
+    }
+    .episode .info h3 {
+      margin: 0;
+      color: #fff;
+    }
+    .episode .info p {
+      margin: 5px 0;
+      color: #aaa;
+    }
+    .episode .actions {
+      text-align: center;
+    }
+    .premium-btn {
+      background-color: #fbc02d;
+      color: #000;
+      padding: 5px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 5px;
+      display: inline-block;
+    }
+    .creators, .related {
+      padding: 20px 30px;
+    }
+    .creators h2, .related h2 {
+      margin-bottom: 10px;
+    }
+    .creator, .related-show {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+.creator img, .related-show img {
+    width: 130px;
+    height: 130px;
+    margin-right: 15px;
+    border-radius: 10%;
+}
+
+    .creator .details, .related-show .details {
+      flex-grow: 1;
+    }
+    .follow-btn {
+      background-color: transparent;
+      border: 1px solid #e53935;
+      color: #e53935;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .related-shows {
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+    }
+    .related-show {
+      flex-direction: column;
+      width: 150px;
+    }
+    .related-show img {
+      border-radius: 10px;
+    }
+    .related-show .details {
+      text-align: center;
+      margin-top: 5px;
+    }
+    @media(min-width:767px){
+      .d-flex.justify-content-center.mb-4.position-relative {
+    width: 600px;
+}
+    }
+     @media (max-width: 576px) {
+    .player-bar {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 10px;
+    }
+
+    .player-bar img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      margin-right: 0;
+    }
+
+    .player-bar > div:nth-child(2) {
+      width: 100%;
+    }
+
+    .player-bar > div:last-child {
+      width: 100%;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-left: 0;
+      margin-top: 10px;
+    }
+
+    .player-bar .icon-btn {
+      font-size: 20px;
+    }
+
+    /* Optional: Hide less important controls on mobile */
+    .player-bar .icon-btn:nth-child(4),  /* Speed */
+    .player-bar .icon-btn:nth-child(6) { /* Close/X */
+      display: none;
+    }
+  }
+  </style>
+</head>
+
+<body>
+  <audio id="episodeAudio" src="assets/Motivational-Song/song1.mp3"></audio>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
+    <div class="container-fluid align-items-center">
+
+      <!-- Sidebar Toggle -->
+      <button class="btn btn-dark me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSidebar"
+        aria-controls="offcanvasSidebar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold text-danger" href="#">
+        KHAKI <span class="bg-danger text-white px-1 rounded">FM</span>
+      </a>
+
+      <!-- Search Box -->
+      <form class="d-flex mx-3 flex-grow-1" role="search">
+        <div class="input-group">
+          <span class="input-group-text bg-dark border-secondary text-white"><i class="bi bi-search"></i></span>
+          <input class="form-control bg-dark text-white border-secondary" type="search"
+            placeholder="Search audiobook & stories" aria-label="Search">
+        </div>
+      </form>
+
+      <!-- Language Selector -->
+      <div class="text-center me-3 d-none d-lg-block">
+        <small class="text-white-50">Languages</small><br>
+        <strong class="text-white">Hindi</strong>
+      </div>
+
+      <!-- Download App Button -->
+      <a href="#" class="btn btn-outline-light me-2 d-none d-lg-block">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Play_Arrow_logo.svg/512px-Google_Play_Arrow_logo.svg.png"
+          width="20" alt="Play Store"> Download App
+      </a>
+
+      <!-- Get Free Trial Button -->
+      <a href="#" class="btn btn-danger fw-bold me-2 d-none d-lg-block">
+        Get Free Trial
+      </a>
+
+      <!-- Login/Signup -->
+      <a href="#" class="text-white text-decoration-none d-none d-lg-block">
+        <i class="bi bi-moon me-1"></i> Login / Signup
+      </a>
+
+    </div>
+  </nav>
+
+  <!-- Offcanvas Sidebar -->
+  <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasSidebar"
+    aria-labelledby="offcanvasSidebarLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title d-flex align-items-center" id="offcanvasSidebarLabel">
+        <span class="text-danger fw-bold">KHAKI<span class="bg-danger text-white px-1 rounded ms-1">FM</span></span>
+      </h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body p-0">
+      <!-- Login Section -->
+      <div class="bg-danger p-3 text-white">
+        <h6 class="mb-1 fw-bold">Login / Signup</h6>
+        <small>For better & personalised experience</small>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item bg-dark text-white border-dark">
+          <i class="bi bi-gem text-danger me-2"></i>Get Free trial
+        </li>
+        <li class="list-group-item bg-dark text-white border-dark">For Creators</li>
+        <li class="list-group-item bg-dark text-white border-dark">About</li>
+        <li class="list-group-item bg-dark text-white border-dark">Legal</li>
+        <li class="list-group-item bg-dark text-white border-dark">Help & Support</li>
+        <li class="list-group-item bg-dark text-white border-dark">Blog</li>
+        <li class="list-group-item bg-dark text-white border-dark">Download Kuku FM app</li>
+        <li class="list-group-item bg-dark text-white border-dark">Careers 🚀</li>
+      </ul>
+
+      <!-- Footer -->
+      <div class="text-center text-secondary small mt-4 mb-2">
+        Made with <span class="text-danger">❤️</span> in India
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container mt-4 pb-5">
+    <!-- Video -->
+   <div class="d-flex justify-content-center mb-4 position-relative" style="margin: auto;">
+  <!-- Background Image -->
+  <img src="assets/Images/ravinder-singhal.png" alt="Episode Thumbnail" class="img-fluid rounded-4" style="width: 100%; height: auto;">
+
+  <!-- Centered Play Button -->
+  <button id="playPauseBtn0" class="play-toggle position-absolute top-50 start-50 translate-middle btn btn-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+  <i id="playPauseIcon0" class="bi bi-play-circle-fill fs-4"></i>
+  </button>
+</div>
+
+
+    <!-- Episode Title and Info -->
+    <h5 class="fw-semibold">Operation Thunder - Dr. Ravinder Singhal</h5>
+    <div class="mb-3 text-white small">
+      ▶ 3M+ &nbsp;&nbsp; ★ 4.4 &nbsp;&nbsp; | U/A 7+ &nbsp;&nbsp; | अपराध | कहानी | Hindi
+    </div>
+
+    <!-- Play Button -->
+ <a href="#" id="playPauseBtn1" class="btn play-btn w-100 py-2 mb-4 play-toggle d-flex align-items-center justify-content-center gap-2">
+  <i id="playPauseIcon1" class="bi bi-play-circle-fill fs-4"></i>
+  <span> Play Episode 1</span>
+</a>
+
+
+
+    <!-- Icons Row -->
+    <div class="d-flex justify-content-around text-white mb-5">
+      <div class="text-center"><i class="bi bi-bookmark"></i><br><small>Save</small></div>
+      <div class="text-center"><i class="bi bi-star"></i><br><small>Rate</small></div>
+      <div class="text-center"><i class="bi bi-share"></i><br><small>Share</small></div>
+      <div class="text-center"><i class="bi bi-gem"></i><br><small>Get Free Trial</small></div>
+    </div>
+  
+
+ <!-- Bottom Player Bar -->
+<div class="player-bar" id="playPauseBtn1" style="background-color: #1f1f1f; padding: 10px; display: flex; align-items: center; color: khaki;  border-radius: 11px;box-shadow: inset 0 0 20px rgb(240 230 140 / 36%), 0 0 30px 5px rgb(240 230 140 / 27%);">
+  <img src="assets/Images/ravinder-singhal.png" alt="Episode Cover" style="width: 60px; height: 60px; object-fit: cover; border-radius: 6px; margin-right: 15px;">
+
+  <div style="flex-grow: 1;">
+    <div style="font-weight: bold; color: khaki;">1. Operation Thunder – Dr. Ravinder Singal</div>
+    <div style="font-size: 0.85rem; color: khaki;">Episode 2/24</div>
+    <!-- <div style="margin-top: 5px; height: 5px; background-color: #444;">
+      <div style="height: 5px; background-color: khaki; width: 100%;"></div>
+    </div> -->
+   <div style="margin-top: 5px; height: 5px; background-color: #444;">
+  <div class="progress-bar-inner" style="height: 5px; background-color: khaki; width: 0%;"></div>
+</div>
+<div style="display: flex; justify-content: space-between; font-size: 0.75rem; margin-top: 4px; color: khaki;">
+  <span class="current-time">0:00</span>
+  <span class="duration-time">0:00</span>
+</div>
+
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 10px; margin-left: 15px;">
+    <span class="icon-btn"><i class="bi bi-skip-backward-fill" style="color: khaki;"></i></span>
+    <span class="icon-btn" id="playPauseBtn">
+      <i id="playPauseIcon" class="bi bi-play-circle-fill" style="font-size: 32px; color: khaki;"></i>
+    </span>
+    <span class="icon-btn"><i class="bi bi-skip-forward-fill" style="color: khaki;"></i></span>
+    <span class="icon-btn" style="color: khaki;">1x</span>
+    <span class="icon-btn"><i class="bi bi-volume-up-fill" style="color: khaki;"></i></span>
+    <span class="icon-btn"><i class="bi bi-x-lg" style="color: khaki;"></i></span>
+  </div>
+</div>
+
+<!-- Operation Thunder Section -->
+<div style="background-color: #1a1a1a; padding: 20px; color: khaki; margin-top: 10px; font-family: sans-serif;">
+  <h2 style="color: khaki; margin-bottom: 10px;">Operation Thunder – Dr. Ravinder Singal</h2>
+  <p><strong>Operation Thunder</strong> was a decisive anti-drug initiative led by <strong>Dr. Ravinder Singal</strong>, Commissioner of Police, Nagpur. It was part of the 'Drug-Free Nagpur' campaign aimed at dismantling drug networks and reducing narcotics-related activities.</p>
+
+  <ul style="list-style-type: square; padding-left: 20px;">
+    <li><strong>Massive Crackdown:</strong> Over 800 offenders were identified, and 153 arrested in a 6-hour city-wide operation.</li>
+    <li><strong>Technology Integration:</strong> Used AI tools like facial recognition and the SIMBA app to track and manage offenders.</li>
+    <li><strong>Major Seizures:</strong> Drugs worth ₹4.55 crore seized including ganja, cocaine, and mephedrone.</li>
+    <li><strong>Community Engagement:</strong> Awareness campaigns and local participation to fight drug abuse.</li>
+    <li><strong>Youth Involvement:</strong> Collaborated with youth groups like The Youthopian Force to empower the younger generation.</li>
+  </ul>
+
+  <p>Operation Thunder showcases the power of strategic policing and proactive community engagement to create a safer, drug-free society in Nagpur.</p>
+
+  <p>🔗 <a href="https://www.youtube.com/watch?v=ba-NIEWQCX8" target="_blank" style="color: khaki; text-decoration: underline;">Watch: Exposing Drug Routes & Youth Involvement</a></p>
+</div>
+
+
+  <!-- new-section -->
+   
+  <div class="description">
+    Aaj Koi Description nahin hai, Kyuki Maha Kumbh Ishwar se milne ka marg hai jise aap sirf sunkar hi mehsoos kar sakte hain.
+    To description chhodiye aur is Mahakumbh mein ye khas show sunkar Bholenath ki Bhakti mein kho jaiye. Jai Mahakaal!
+  </div>
+
+  <div class="episode">
+    <img src="assets/Images/01.jpg" alt="Episode Image">
+    <div class="info">
+      <h3>1. Kya hai Kumbh Mela</h3>
+      <p>5 mins 34 secs · 🔒 46K+ Listening Now</p>
+    </div>
+    <div class="actions">
+      <div class="premium-btn">Get Premium to unlock</div>
+    </div>
+  </div>
+
+  <!-- Repeat .episode blocks for other episodes -->
+
+  <div class="creators">
+    <h2>Show Creators</h2>
+    <div class="creator">
+      <img src="assets/Images/01.jpg" alt="Myth Media Logo">
+      <div class="details">
+        <strong>MYTH MEDIA SOLUTION PVT LTD.</strong><br>
+        Audio Creator · 1.4K Followers
+      </div>
+      <button class="follow-btn">Follow</button>
+    </div>
+
+    <div class="creator">
+      <img src="assets/Images/01.jpg" alt="Priyanka">
+      <div class="details">
+        <strong>Priyanka</strong><br>
+        Lead Writer · 1K Followers
+      </div>
+      <button class="follow-btn">Follow</button>
+    </div>
+  </div>
+
+  <div class="related">
+    <h2>More Related Shows</h2>
+    <div class="related-shows">
+      <div class="related-show">
+        <img src="assets/Images/01.jpg" alt="Related Show">
+        <div class="details">
+          Naga Sadhu<br>
+          118K+ Plays
+        </div>
+      </div>
+      <div class="related-show">
+        <img src="assets/Images/01.jpg" alt="Related Show">
+        <div class="details">
+          Hindu Dharm<br>
+          102K+ Plays
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+<script>
+  const audio = document.getElementById('episodeAudio');
+
+  const buttons = [
+    {
+      button: document.getElementById('playPauseBtn0'),
+      icon: document.getElementById('playPauseIcon0')
+    },
+    {
+      button: document.getElementById('playPauseBtn1'),
+      icon: document.getElementById('playPauseIcon1')
+    },
+    {
+      button: document.getElementById('playPauseBtn'),
+      icon: document.getElementById('playPauseIcon')
+    }
+  ];
+
+  const progressBar = document.querySelector('.progress-bar-inner');
+  const currentTimeEl = document.querySelector('.current-time');
+  const durationTimeEl = document.querySelector('.duration-time');
+
+  function updateIcons(isPlaying) {
+    const iconClass = isPlaying ? 'bi-pause-circle-fill' : 'bi-play-circle-fill';
+    buttons.forEach(({ icon }) => {
+      icon.classList.remove('bi-play-circle-fill', 'bi-pause-circle-fill');
+      icon.classList.add(iconClass);
+    });
+  }
+
+  function togglePlay() {
+    if (audio.paused) {
+      audio.play();
+    } else {
+      audio.pause();
+    }
+  }
+
+  // Attach toggle handler to each button
+  buttons.forEach(({ button }) => {
+    button.addEventListener('click', (e) => {
+      e.preventDefault();
+      togglePlay();
+    });
+  });
+
+  // Sync icons when audio plays or pauses
+  audio.addEventListener('play', () => updateIcons(true));
+  audio.addEventListener('pause', () => updateIcons(false));
+
+  // Update progress bar and times
+  audio.addEventListener('timeupdate', () => {
+    const progress = (audio.currentTime / audio.duration) * 100;
+    progressBar.style.width = progress + '%';
+    currentTimeEl.textContent = formatTime(audio.currentTime);
+    durationTimeEl.textContent = formatTime(audio.duration);
+  });
+
+  function formatTime(sec) {
+    const minutes = Math.floor(sec / 60);
+    const seconds = Math.floor(sec % 60);
+    return `${minutes}:${seconds < 10 ? '0' + seconds : seconds}`;
+  }
+</script>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

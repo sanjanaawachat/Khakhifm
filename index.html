@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="assets/css/custom-style.css">
+</head>
+
+
+
+<body>
+     <div class="container-mt">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
+  <div class="container-fluid align-items-center">
+
+    <!-- Sidebar Toggle -->
+    <button class="btn btn-dark me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSidebar" aria-controls="offcanvasSidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold text-danger" href="#">
+      KHAKI <span class="bg-danger text-white px-1 rounded">FM</span>
+       <!-- <img src="assets/Images/khakhifm-logo.png"> -->
+    </a>
+
+    <!-- Search Box -->
+    <form class="d-flex mx-3 flex-grow-1" role="search">
+      <div class="input-group">
+        <span class="input-group-text bg-dark border-secondary text-white"><i class="bi bi-search"></i></span>
+        <input class="form-control bg-dark text-white border-secondary" type="search" placeholder="Search audiobook & stories" aria-label="Search">
+      </div>
+    </form>
+
+    <!-- Language Selector -->
+    <div class="text-center me-3 d-none d-lg-block">
+      <small class="text-white-50">Languages</small><br>
+      <strong class="text-white">Hindi</strong>
+    </div>
+
+    <!-- Download App Button -->
+    <a href="#" class="btn btn-outline-light me-2 d-none d-lg-block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Play_Arrow_logo.svg/512px-Google_Play_Arrow_logo.svg.png" width="20" alt="Play Store"> Download App
+    </a>
+
+    <!-- Get Free Trial Button -->
+    <a href="#" class="btn btn-danger fw-bold me-2 d-none d-lg-block">
+      Get Free Trial
+    </a>
+
+    <!-- Login/Signup -->
+    <a href="#" id="theme-toggle" class="text-white text-decoration-none d-none d-lg-block">
+  <i class="bi bi-moon me-1"></i> Login / Signup
+</a>
+
+
+  </div>
+</nav>
+
+<!-- Offcanvas Sidebar -->
+<!-- Offcanvas Sidebar -->
+<div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasSidebar" aria-labelledby="offcanvasSidebarLabel">
+  <div class="offcanvas-header border-bottom">
+    <!-- Logo and Close -->
+    <h5 class="offcanvas-title d-flex align-items-center" id="offcanvasSidebarLabel">
+      <span class="text-danger fw-bold">KHAKI<span class="bg-danger text-white px-1 rounded ms-1">FM</span></span>
+    </h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="offcanvas-body p-0">
+    <!-- Login Section -->
+    <div class="bg-danger p-3 text-white">
+      <h6 class="mb-1 fw-bold">Login / Signup</h6>
+      <small>For better & personalised experience</small>
+    </div>
+
+    <!-- Navigation Links -->
+  <ul class="list-group list-group-flush">
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/free-trial" class="text-white text-decoration-none d-block">
+      <i class="bi bi-gem text-danger me-2"></i>Get Free trial
+    </a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/creators" class="text-white text-decoration-none d-block">For Creators</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/about" class="text-white text-decoration-none d-block">About</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/legal" class="text-white text-decoration-none d-block">Legal</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/support" class="text-white text-decoration-none d-block">Help & Support</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="news.html" class="text-white text-decoration-none d-block">Blog</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/download" class="text-white text-decoration-none d-block">Download Kuku FM app</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/careers" class="text-white text-decoration-none d-block">Careers 🚀</a>
+  </li>
+</ul>
+
+
+    <!-- Footer -->
+    <div class="text-center text-secondary small mt-4 mb-2">
+      Made with <span class="text-danger">❤️</span> in India
+    </div>
+  </div>
+</div>
+
+
+
+    <!-- <div class="main-container">
+        
+        <h1>Welcome to Khaki FM</h1>
+        <p>This is a Bootstrap container with top margin.</p>  
+    </div> -->
+
+    <div class="container-mt mt-4 p-2">
+  <div class="row g-3">
+    <div class="col-md-3 col-12 col-30">
+  <div class="image-card">
+    <img src="assets/Images/ravinder-singhal.png" alt="Image 1">
+    <a href="innerpage.html" class="play-button">▶</a>
+  </div>
+</div>
+<div class="col-md-3 col-12 col-30">
+  <div class="image-card">
+    <img src="assets/Images/police2.png" alt="Image 2">
+    <a href="innerpage.html" class="play-button">▶</a>
+  </div>
+</div>
+<div class="col-md-3 col-12 col-30">
+  <div class="image-card">
+    <img src="assets/Images/police3.png" alt="Image 3">
+    <a href="innerpage.html" class="play-button">▶</a>
+  </div>
+</div>
+
+    <div class="col-md-3"></div>
+  <h4>Daily New Episodes</h2>
+<div class="carousel">
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/police1.png');">
+    <div class="card-title">Police 1</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/police2.png');">
+    <div class="card-title">Police 2</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 3</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 4</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 5</div>
+  </div>
+   <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/police1.png');">
+    <div class="card-title">Police 1</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/police2.png');">
+    <div class="card-title">Police 2</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 3</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 4</div>
+  </div>
+  <div class="card" style="background-image: url('assets/Images/01.jpg');">
+    <div class="card-title">Police 5</div>
+  </div>
+</div>
+
+<!-- 2nd coursel -->
+ <h3>Top 10 in India</h2>
+
+<div class="carousel">
+  <div class="card">
+    <div class="rank">1</div>
+    <img src="assets/Images/police1.png" alt="Rich Dad">
+    <div class="card-content"><h4>Rich Dad Poor Dad</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">2</div>
+    <img src="assets/Images/police1.png" alt="Dil Bechara">
+    <div class="card-content"><h4>Dil Bechara</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">3</div>
+    <img src="assets/Images/police1.png" alt="Yoga">
+    <div class="card-content"><h4>Yoga for Digestion</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">4</div>
+    <img src="assets/Images/police1.png" alt="Chanakya Niti">
+    <div class="card-content"><h4>Chanakya Niti</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">5</div>
+    <img src="assets/Images/police1.png" alt="Ajab Sa Ishq">
+    <div class="card-content"><h4>Ajab Sa Ishq</h4></div>
+  </div>
+  <!-- Add cards 6–10 here as needed -->
+     <div class="card">
+    <div class="rank">6</div>
+    <img src="assets/Images/police1.png" alt="Dil Bechara">
+    <div class="card-content"><h4>Dil Bechara</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">7</div>
+    <img src="assets/Images/police1.png" alt="Yoga">
+    <div class="card-content"><h4>Yoga for Digestion</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">8</div>
+    <img src="assets/Images/police1.png" alt="Chanakya Niti">
+    <div class="card-content"><h4>Chanakya Niti</h4></div>
+  </div>
+  <div class="card">
+    <div class="rank">9</div>
+    <img src="assets/Images/police1.png" alt="Ajab Sa Ishq">
+    <div class="card-content"><h4>Ajab Sa Ishq</h4></div>
+  </div>
+</div>
+ 
+
+<!-- box-code -->
+ <!-- Discover More Section -->
+<section class="bg-black text-light py-4" style="font-family: 'Poppins', sans-serif;">
+  <div class="container">
+    <!-- Full-width Button -->
+    <a href="#" class="btn w-100 border border-danger text-danger rounded-3 py-2 fw-medium text-center">
+      Discover More
+    </a>
+
+    <!-- Made in India Text -->
+    <div class="mt-4 text-center text-secondary">
+      Made with <span class="text-danger">❤️</span> in India
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-4" style="font-family: 'Poppins', sans-serif;">
+  <div class="container text-center text-md-start">
+    <div class="row text-md-left">
+      <!-- Brand & Social -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+        <h5 class="fw-bold text-danger mb-3">KHAKI <span class="border border-danger px-2 py-1 rounded text-danger">FM</span></h5>
+        <h6 class="text-uppercase text-danger fw-semibold">Follow Us On</h6>
+        <div class="mt-2">
+          <a href="#" class="text-light me-3"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-light me-3"><i class="fab fa-youtube fa-lg"></i></a>
+          <a href="#" class="text-light me-3"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-instagram fa-lg"></i></a>
+        </div>
+        <p class="mt-4 small text-secondary">
+          © 2025 Kuku FM (Mebigo Labs Private limited)<br>
+          All Rights Reserved
+        </p>
+      </div>
+
+      <!-- Company -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h6 class="text-uppercase fw-semibold text-danger">Company</h6>
+        <p><a href="#" class="text-light text-decoration-none">About Us</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Careers</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Our Team</a></p>
+      </div>
+
+      <!-- General -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h6 class="text-uppercase fw-semibold text-danger">General</h6>
+        <p><a href="#" class="text-light text-decoration-none">Help & Support</a></p>
+        <p><a href="news.html" class="text-light text-decoration-none">Blog</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Partner Program</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Kuku FM for Business</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Creator Login</a></p>
+      </div>
+
+      <!-- Legal -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h6 class="text-uppercase fw-semibold text-danger">Legal</h6>
+        <p><a href="#" class="text-light text-decoration-none">Contact Us</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Payments Policy</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Privacy Policy</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Piracy Policy</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Terms and Condition</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Report abuse (DMCA)</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Annual Returns</a></p>
+      </div>
+
+      <!-- Genres -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+        <h6 class="text-uppercase fw-semibold text-danger">Genres</h6>
+        <p><a href="#" class="text-light text-decoration-none">Love</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Personal Finance</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Historical</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Information</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Career</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Religion</a></p>
+        <p><a href="#" class="text-light text-decoration-none">Self Help</a></p>
+        <p><a href="#" class="text-light text-decoration-none">All Genres</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-4 border-top pt-3 small">
+    <span>Made with ❤️ in India</span>
+  </div>
+</footer>
+
+</div>
+     </div>
+
+
+
+     <script>
+  // Check if a theme was saved
+  if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('dark-mode');
+    document.querySelector('#theme-toggle i').classList.replace('bi-moon', 'bi-sun');
+  }
+
+  document.getElementById('theme-toggle').addEventListener('click', function (e) {
+    e.preventDefault();
+    const body = document.body;
+    const icon = this.querySelector('i');
+
+    body.classList.toggle('dark-mode');
+
+    if (body.classList.contains('dark-mode')) {
+      icon.classList.replace('bi-moon', 'bi-sun');
+      localStorage.setItem('theme', 'dark');
+    } else {
+      icon.classList.replace('bi-sun', 'bi-moon');
+      localStorage.setItem('theme', 'light');
+    }
+  });
+</script>
+
+
+</body>
+
+</html>

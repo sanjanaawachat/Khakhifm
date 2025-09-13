@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>News Page Layout</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
+  <div class="container-fluid align-items-center">
+
+    <!-- Sidebar Toggle -->
+    <button class="btn btn-dark me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSidebar" aria-controls="offcanvasSidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold text-danger" href="#">
+      KHAKI <span class="bg-danger text-white px-1 rounded">FM</span>
+       <!-- <img src="assets/Images/khakhifm-logo.png"> -->
+    </a>
+
+    <!-- Search Box -->
+    <form class="d-flex mx-3 flex-grow-1" role="search">
+      <div class="input-group">
+        <span class="input-group-text bg-dark border-secondary text-white"><i class="bi bi-search"></i></span>
+        <input class="form-control bg-dark text-white border-secondary" type="search" placeholder="Search audiobook & stories" aria-label="Search">
+      </div>
+    </form>
+
+    <!-- Language Selector -->
+    <div class="text-center me-3 d-none d-lg-block">
+      <small class="text-white-50">Languages</small><br>
+      <strong class="text-white">Hindi</strong>
+    </div>
+
+    <!-- Download App Button -->
+    <a href="#" class="btn btn-outline-light me-2 d-none d-lg-block">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Google_Play_Arrow_logo.svg/512px-Google_Play_Arrow_logo.svg.png" width="20" alt="Play Store"> Download App
+    </a>
+
+    <!-- Get Free Trial Button -->
+    <a href="#" class="btn btn-danger fw-bold me-2 d-none d-lg-block">
+      Get Free Trial
+    </a>
+
+    <!-- Login/Signup -->
+    <a href="#" id="theme-toggle" class="text-white text-decoration-none d-none d-lg-block">
+  <i class="bi bi-moon me-1"></i> Login / Signup
+</a>
+
+
+  </div>
+</nav>
+
+<!-- Offcanvas Sidebar -->
+<!-- Offcanvas Sidebar -->
+<div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasSidebar" aria-labelledby="offcanvasSidebarLabel">
+  <div class="offcanvas-header border-bottom">
+    <!-- Logo and Close -->
+    <h5 class="offcanvas-title d-flex align-items-center" id="offcanvasSidebarLabel">
+      <span class="text-danger fw-bold">KHAKI<span class="bg-danger text-white px-1 rounded ms-1">FM</span></span>
+    </h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="offcanvas-body p-0">
+    <!-- Login Section -->
+    <div class="bg-danger p-3 text-white">
+      <h6 class="mb-1 fw-bold">Login / Signup</h6>
+      <small>For better & personalised experience</small>
+    </div>
+
+    <!-- Navigation Links -->
+  <ul class="list-group list-group-flush">
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/free-trial" class="text-white text-decoration-none d-block">
+      <i class="bi bi-gem text-danger me-2"></i>Get Free trial
+    </a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/creators" class="text-white text-decoration-none d-block">For Creators</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/about" class="text-white text-decoration-none d-block">About</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/legal" class="text-white text-decoration-none d-block">Legal</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/support" class="text-white text-decoration-none d-block">Help & Support</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="news.html" class="text-white text-decoration-none d-block">Blog</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/download" class="text-white text-decoration-none d-block">Download Kuku FM app</a>
+  </li>
+  <li class="list-group-item bg-dark text-white border-dark">
+    <a href="/careers" class="text-white text-decoration-none d-block">Careers 🚀</a>
+  </li>
+</ul>
+
+
+    <!-- Footer -->
+    <div class="text-center text-secondary small mt-4 mb-2">
+      Made with <span class="text-danger">❤️</span> in India
+    </div>
+  </div>
+</div>
+<div class="container mt-5">
+  <div class="row">
+    <!-- 8 Column Main Content -->
+    <div class="col-lg-8">
+      <!-- Featured News -->
+      <div class="card mb-4">
+        <img src="your-featured-image.jpg" class="card-img-top" alt="Featured">
+        <div class="card-body">
+          <h2 class="card-title">Mrunal Thakur and Danish Sait lead KFC’s campaign</h2>
+          <p class="card-text text-muted">The campaign has been conceptualised and executed by FCB Neo.</p>
+          <p class="text-secondary small">May 15, 2025 · 2 Min read</p>
+        </div>
+      </div>
+
+      <!-- Other News Cards -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Adityan">
+            <div class="card-body">
+              <h5 class="card-title">Jupiter Money appoints Adityan Kayalakal</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Baskin Robbins">
+            <div class="card-body">
+              <h5 class="card-title">Baskin Robbins rolls out new Italian Gelato</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+         <!-- Other News Cards -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Adityan">
+            <div class="card-body">
+              <h5 class="card-title">Jupiter Money appoints Adityan Kayalakal</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Baskin Robbins">
+            <div class="card-body">
+              <h5 class="card-title">Baskin Robbins rolls out new Italian Gelato</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+         <!-- Other News Cards -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Adityan">
+            <div class="card-body">
+              <h5 class="card-title">Jupiter Money appoints Adityan Kayalakal</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Baskin Robbins">
+            <div class="card-body">
+              <h5 class="card-title">Baskin Robbins rolls out new Italian Gelato</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+         <!-- Other News Cards -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Adityan">
+            <div class="card-body">
+              <h5 class="card-title">Jupiter Money appoints Adityan Kayalakal</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card">
+            <img src="assets/Images/police2.png" class="card-img-top" alt="Baskin Robbins">
+            <div class="card-body">
+              <h5 class="card-title">Baskin Robbins rolls out new Italian Gelato</h5>
+              <p class="card-text"><small class="text-muted">May 15, 2025 · 1 Min read</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Column Sidebar -->
+    <div class="col-lg-4">
+      <!-- Latest Stories -->
+      <h5 class="mb-3">Latest Stories</h5>
+
+      <div class="d-flex mb-3">
+        <img src="assets/Images/police2.png" class="me-2 rounded" style="width: 80px;" alt="thumb">
+        <div>
+          <p class="mb-1 fw-bold small">Mrunal Thakur and Danish Sait lead KFC’s campaign</p>
+        </div>
+      </div>
+
+      <div class="d-flex mb-3">
+        <img src="assets/Images/police2.png" class="me-2 rounded" style="width: 80px;" alt="thumb">
+        <div>
+          <p class="mb-1 fw-bold small">Jupiter Money appoints Adityan Kayalakal</p>
+        </div>
+      </div>
+
+      <div class="d-flex mb-4">
+        <img src="assets/Images/police2.png" class="me-2 rounded" style="width: 80px;" alt="thumb">
+        <div>
+          <p class="mb-1 fw-bold small">Baskin Robbins rolls out Gelato</p>
+        </div>
+      </div>
+
+      <!-- Newsletter Subscription -->
+      <div class="p-4 border rounded text-center bg-light">
+        <h5>Subscribe to our Newsletter!</h5>
+        <p>Be the first to get exclusive offers and the latest news</p>
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email address">
+          </div>
+          <div class="mb-3">
+            <input type="checkbox"> I'm not a robot
+          </div>
+          <button class="btn btn-primary w-100">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
